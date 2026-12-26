@@ -1,6 +1,6 @@
 # Hi, I'm Kyle
 
-I studied industrial engineering at Kansas State. These days I'm mostly into data engineering, infrastructure and automating the repetitive parts.
+I studied industrial engineering at Kansas State. Currently I enjoy data engineering, infrastructure and automating repetitive parts of a task. I also enjoy learning new frameworks and languages.
 
 ## What I'm building
 
